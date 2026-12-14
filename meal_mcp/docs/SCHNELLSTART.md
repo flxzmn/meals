@@ -41,10 +41,9 @@ kostenlos; größere Firmen brauchen ein Abo. Das gilt auch für einen Server be
 ```powershell
 git clone https://github.com/flxzmn/meals.git
 cd meals\meal_mcp
-git switch chatgpt-http
 ```
 
-`git switch` braucht es nur, solange Docker noch nicht in `main` ist. Einen geheimen Pfad erzeugen:
+Einen geheimen Pfad erzeugen:
 
 ```powershell
 [guid]::NewGuid().ToString("N")
